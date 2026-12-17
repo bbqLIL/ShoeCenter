@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ShoeCenterLibrary/ShoeCenterLibrary.csproj" />
+  <Project Path="ShoeCenterWpf/ShoeCenterWpf.csproj" Id="25ed925d-c10a-48cb-9ef1-58d22c197bd8" />
+</Solution>
