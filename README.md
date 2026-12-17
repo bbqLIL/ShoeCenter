@@ -21,5 +21,5 @@
 - `ShoeCenterDatabase\script.sql` - скрипт базы данных
 - `ShoeCenterDatabase\ShoeCenterDiagram.drawio.pdf` - ER-диаграмма
 
-##Автор
+## Автор
 Шипина Алиса Анатольевна ИСПП-41
